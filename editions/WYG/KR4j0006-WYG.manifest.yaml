@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR4j0006_000-WYG.yaml, hash: 'sha256:171693ef56305b0d2aa08dd6a4a09f2fc46cec550f24c10aa11dd5aaf94ac7af'}
   - {seq: 1, filename: KR4j0006_001-WYG.yaml, hash: 'sha256:aab64c1146c4d83a16d8913aac0624c03dd400fc08784e57729bdaba2d6ff00d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4j0006_000-WYG.markers.yaml, hash: 'sha256:1d98b392440ff1a613bca2fe5946fc0be0904dae96d84f782c9ae98d6a59328c'}
-  - {seq: 1, role: markers, filename: assets/KR4j0006_001-WYG.markers.yaml, hash: 'sha256:10104f7e1ad3786b75b55e85a35615af9bf724b8bbf153784061156d11ed9159'}
+  - {seq: 0, role: markers, filename: assets/KR4j0006_000-WYG.markers.yaml, hash: 'sha256:1b8f0bb6723bc3a81ba5ef6029fe818d3fdfb72a8a08906d2f1b87e2e1d1fac5'}
+  - {seq: 1, role: markers, filename: assets/KR4j0006_001-WYG.markers.yaml, hash: 'sha256:7f0f99b314cf53bd3553b805c4e76aacc2b6520e4a5108fbfd1d6b165c6eb7a1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 山谷詞
   type: section
   level: 1
-hash: sha256:5b6f9832e8eff7c51282e947b33faac9476ef2ff43932f020665f8ea17286aa3
+hash: sha256:20ecbffbd5c1d3a13645518868f65d1cf8c698aa609639efa453f9a85eeb7b3a
